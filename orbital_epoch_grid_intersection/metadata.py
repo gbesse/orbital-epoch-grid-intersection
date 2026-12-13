@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Comparer la couverture à cadence régulière de deux grilles temporelles', 'en': 'Compare regular-cadence coverage of two epoch grids', 'es': 'Comparar cobertura de cadencia regular en dos rejillas temporales'}

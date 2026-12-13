@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbital-epoch-grid-intersection"
+version = "0.1.0a1"
+description = "FR: Comparer la couverture à cadence régulière de deux grilles temporelles | EN: Compare regular-cadence coverage of two epoch grids | ES: Comparar cobertura de cadencia regular en dos rejillas temporales"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+orbital-epoch-grid-intersection = "orbital_epoch_grid_intersection.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["orbital_epoch_grid_intersection*"]
